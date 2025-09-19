@@ -1,0 +1,10 @@
+.footer {
+  flex-shrink: 1;
+}
+
+.footer__text {
+  display: flex;
+  justify-content: center;
+  color: red;
+  font-size: 20px;
+}
